@@ -1,0 +1,13 @@
+# My First GitHub Push 🚀
+
+This is my very first push contribution to GitHub!
+
+## What is this?
+
+This is just a test file to confirm that I've made a valid contribution (push) to a GitHub repository.
+
+✅ Done using GitHub via browser!
+
+---
+
+_Thank you, GitHub!_
